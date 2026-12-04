@@ -898,16 +898,16 @@ updateConnection();
       <div class="law">Điều 5 Luật Bảo vệ bí mật nhà nước 2025</div></div></div></div>
       <ol class="grid"></ol></div><footer>Nhấn vào bất kỳ vị trí nào để vào tra cứu.<button type="button">Vào tra cứu →</button></footer></dialog>`;
   const entries = [
-    ["Xác định bí mật nhà nước ngoài danh mục", "Xác định một thông tin là bí mật nhà nước (BMNN) khi thông tin đó không thuộc danh mục BMNN."],
-    ["Soạn thảo, lưu giữ tài liệu trên thiết bị đang kết nối mạng", "Soạn thảo hoặc lưu giữ tài liệu BMNN trên máy tính hoặc thiết bị khác đang kết nối với mạng máy tính (trừ mạng LAN độc lập), mạng Internet hoặc mạng viễn thông. Riêng đối với việc lưu giữ BMNN, áp dụng ngoại lệ khi việc lưu giữ được thực hiện theo quy định của pháp luật về cơ yếu và quy định khác của pháp luật có liên quan."],
-    ["Làm lộ, chiếm đoạt, mua, bán BMNN hoặc xâm hại tài liệu, vật chứa", "Làm lộ, chiếm đoạt, mua hoặc bán BMNN. Làm sai lệch, làm hư hỏng hoặc làm mất tài liệu, vật chứa BMNN."],
-    ["Thu thập, trao đổi, cung cấp, chuyển giao hoặc xử lý trái pháp luật", "Thu thập, trao đổi, cung cấp hoặc chuyển giao BMNN trái pháp luật. Sao, chụp, lưu giữ, vận chuyển, giao, nhận, thu hồi hoặc tiêu hủy tài liệu, vật chứa BMNN trái pháp luật."],
-    ["Mang tài liệu, vật chứa ra khỏi nơi lưu giữ", "Mang tài liệu hoặc vật chứa BMNN ra khỏi nơi lưu giữ trái pháp luật."],
-    ["Lợi dụng, lạm dụng việc bảo vệ BMNN hoặc sử dụng BMNN sai mục đích", "Lợi dụng, lạm dụng việc bảo vệ BMNN hoặc sử dụng BMNN để thực hiện hoặc che giấu hành vi vi phạm pháp luật, xâm phạm quyền và lợi ích hợp pháp hoặc cản trở hoạt động của cơ quan, tổ chức, cá nhân."],
-    ["Truyền đưa BMNN trên mạng trái quy định", "Truyền đưa BMNN trên mạng máy tính (trừ mạng LAN độc lập), mạng Internet hoặc mạng viễn thông trái với quy định của pháp luật về cơ yếu hoặc quy định khác của pháp luật có liên quan."],
-    ["Soạn thảo, lưu giữ tài liệu trên thiết bị chưa bảo đảm an ninh, an toàn", "Sử dụng máy tính hoặc thiết bị khác để soạn thảo, lưu giữ tài liệu BMNN khi chưa bảo đảm an ninh, an toàn, phòng, chống xâm phạm BMNN."],
-    ["Sử dụng thiết bị thu, phát tín hiệu, ghi âm, ghi hình khi chưa được phép", "Khi chưa được người có thẩm quyền cho phép, sử dụng dưới bất kỳ hình thức nào thiết bị có tính năng thu, phát tín hiệu, ghi âm, ghi hình trong hội nghị, hội thảo hoặc cuộc họp có nội dung BMNN."],
-    ["Xâm phạm BMNN bằng công nghệ hoặc đăng tải, phát tán BMNN", "Sử dụng trí tuệ nhân tạo hoặc công nghệ mới để xâm phạm BMNN. Đăng tải BMNN trên phương tiện thông tin đại chúng. Đăng tải hoặc phát tán BMNN trên mạng Internet hoặc mạng viễn thông."]
+    ["XÁC ĐỊNH BÍ MẬT NHÀ NƯỚC NGOÀI DANH MỤC", "Xác định bí mật nhà nước đối với thông tin không thuộc danh mục bí mật nhà nước."],
+    ["SOẠN THẢO, LƯU GIỮ TRÁI QUY ĐỊNH", "Soạn thảo, lưu giữ tài liệu bí mật nhà nước trên máy tính hoặc thiết bị khác đang kết nối với mạng máy tính (trừ mạng LAN độc lập), mạng Internet, mạng viễn thông, trừ trường hợp lưu giữ bí mật nhà nước theo quy định của pháp luật về cơ yếu và quy định khác của pháp luật có liên quan."],
+    ["LÀM LỘ, CHIẾM ĐOẠT, MUA, BÁN BÍ MẬT NHÀ NƯỚC", "Làm lộ, chiếm đoạt, mua, bán bí mật nhà nước, làm sai lệch, hư hỏng, mất tài liệu, vật chứa bí mật nhà nước."],
+    ["THU THẬP, TRAO ĐỔI, CUNG CẤP, CHUYỂN GIAO TRÁI PHÁP LUẬT", "Thu thập, trao đổi, cung cấp, chuyển giao bí mật nhà nước trái pháp luật; sao, chụp, lưu giữ, vận chuyển, giao, nhận, thu hồi, tiêu hủy tài liệu, vật chứa bí mật nhà nước trái pháp luật."],
+    ["MANG TÀI LIỆU, VẬT CHỨA BÍ MẬT NHÀ NƯỚC RA KHỎI NƠI LƯU GIỮ TRÁI PHÁP LUẬT", "Mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ trái pháp luật."],
+    ["LỢI DỤNG, LẠM DỤNG BẢO VỆ BÍ MẬT NHÀ NƯỚC", "Lợi dụng, lạm dụng việc bảo vệ bí mật nhà nước, sử dụng bí mật nhà nước để thực hiện, che giấu hành vi vi phạm pháp luật, xâm phạm quyền và lợi ích hợp pháp hoặc cản trở hoạt động của cơ quan, tổ chức, cá nhân."],
+    ["TRUYỀN ĐƯA BÍ MẬT NHÀ NƯỚC TRÁI QUY ĐỊNH", "Truyền đưa bí mật nhà nước trên mạng máy tính (trừ mạng LAN độc lập), mạng Internet, mạng viễn thông trái với quy định của pháp luật về cơ yếu hoặc quy định khác của pháp luật có liên quan."],
+    ["SỬ DỤNG MÁY TÍNH, THIẾT BỊ KHÁC KHI CHƯA BẢO ĐẢM AN NINH, AN TOÀN", "Sử dụng máy tính, thiết bị khác để soạn thảo, lưu giữ tài liệu bí mật nhà nước khi chưa bảo đảm an ninh, an toàn, phòng, chống xâm phạm bí mật nhà nước."],
+    ["SỬ DỤNG THIẾT BỊ CÓ TÍNH NĂNG THU, PHÁT TÍN HIỆU, GHI ÂM, GHI HÌNH TRÁI QUY ĐỊNH", "Sử dụng thiết bị có tính năng thu, phát tín hiệu, ghi âm, ghi hình trong hội nghị, hội thảo, cuộc họp có nội dung bí mật nhà nước dưới mọi hình thức khi chưa được người có thẩm quyền cho phép."],
+    ["SỬ DỤNG TRÍ TUỆ NHÂN TẠO HOẶC CÔNG NGHỆ MỚI ĐỂ XÂM PHẠM BÍ MẬT NHÀ NƯỚC", "Sử dụng trí tuệ nhân tạo hoặc công nghệ mới để xâm phạm bí mật nhà nước; đăng tải bí mật nhà nước trên phương tiện thông tin đại chúng, đăng tải, phát tán bí mật nhà nước trên mạng Internet, mạng viễn thông."]
   ];
   const list = root.querySelector('ol');
   entries.forEach(([title, detail], i) => {
